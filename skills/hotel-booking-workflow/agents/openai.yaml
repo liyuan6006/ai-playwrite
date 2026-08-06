@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hotel Booking Workflow"
+  short_description: "Run the recorded local hotel booking flow"
+  default_prompt: "Use $hotel-booking-workflow to complete the local hotel reservation and leave the browser open for inspection."
